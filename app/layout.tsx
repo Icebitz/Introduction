@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { IBM_Plex_Sans } from "next/font/google";
 
+import { TechParticleField } from "./components/TechParticleField";
 import "./globals.css";
 
 const sans = IBM_Plex_Sans({
@@ -27,6 +28,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={sans.className}>
+        <TechParticleField />
         {children}
       </body>
     </html>
