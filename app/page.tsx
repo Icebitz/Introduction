@@ -55,6 +55,8 @@ const projects = [
       "A tool-using copilot that turns operational runbooks into multi-step automations, with retrieval over internal docs and human approval before anything irreversible runs.",
     outcome: "Up to 70% of routine workflows automated",
     tags: ["Python", "LangGraph", "LLM", "FastAPI", "PostgreSQL"],
+    image: "/images/project-ops-copilot.jpg",
+    alt: "Operations copilot console with a runbook checklist and an approval step",
   },
   {
     kind: "RAG",
@@ -64,6 +66,8 @@ const projects = [
       "An internal knowledge assistant that answers from company documents, cites every source, and hands off to a human when confidence drops below threshold.",
     outcome: "Every answer traced to a source",
     tags: ["Next.js", "Python", "RAG", "PostgreSQL", "LLM"],
+    image: "/images/project-knowledge-assistant.jpg",
+    alt: "Knowledge assistant showing an answer with cited source chips",
   },
   {
     kind: "ML platform",
@@ -73,6 +77,8 @@ const projects = [
       "End-to-end pipelines for training, evaluation, and batch inference, with reproducible data workflows and monitoring at every stage.",
     outcome: "35–60% faster processing",
     tags: ["Python", "PyTorch", "Databricks", "GCP", "ETL"],
+    image: "/images/project-ml-pipeline.jpg",
+    alt: "Pipeline board with extract, train, evaluate, and serve stages",
   },
   {
     kind: "Full stack",
@@ -82,6 +88,8 @@ const projects = [
       "A React and Next.js console over high-volume event APIs — fast filters, saved views, and charts that stay responsive at scale.",
     outcome: "20–40% performance improvement",
     tags: ["React", "Next.js", "TypeScript", "Node.js", "PostgreSQL"],
+    image: "/images/project-analytics.jpg",
+    alt: "Analytics console with a line chart and metric tiles",
   },
   {
     kind: "Backend",
@@ -91,6 +99,8 @@ const projects = [
       "Service layer and API gateway powering multiple products: auth, rate limits, background jobs, and CI/CD across 15+ deployments.",
     outcome: "15+ production deployments",
     tags: ["FastAPI", "Django", "Node.js", "PostgreSQL", "GCP", "CI/CD"],
+    image: "/images/project-api-platform.jpg",
+    alt: "API platform service map with linked nodes and a deployment status",
   },
   {
     kind: "Web3",
@@ -100,6 +110,8 @@ const projects = [
       "A block explorer for wallets, contracts, and NFT collections, reading directly from Ethereum with cached on-chain data.",
     outcome: "Live mainnet data, cached for speed",
     tags: ["Ethereum", "Web3.js", "Smart Contracts", "Next.js", "Node.js"],
+    image: "/images/project-asset-explorer.jpg",
+    alt: "On-chain explorer with a wallet header and a list of token rows",
   },
 ];
 
@@ -428,6 +440,10 @@ export default function Home() {
                   key={project.title}
                   style={index % 2 === 1 ? { ["--d" as string]: "60ms" } : undefined}
                 >
+                  <div className="project-media">
+                    <img src={project.image} alt={project.alt} width={960} height={540} />
+                  </div>
+                  <div className="project-body">
                   <div className="project-top">
                     <span className="project-kind">{project.kind}</span>
                     <span className="project-index">{project.index}</span>
@@ -440,6 +456,7 @@ export default function Home() {
                       <li key={tag}>{tag}</li>
                     ))}
                   </ul>
+                  </div>
                 </article>
               ))}
             </div>
