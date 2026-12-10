@@ -69,15 +69,8 @@ timeline
 
 ## Contact
 
-[olaf3915@gmail.com](mailto:olaf3915@gmail.com) · Prague · [Resume](public/Viktor_Lin.pdf) · [Telegram](https://t.me/icebit_94)
+[olaf3915@gmail.com](mailto:olaf3915@gmail.com) · Prague · [Resume](resume.pdf) · [Telegram](https://t.me/icebit_94)
 
-## Development
+## Site
 
-Node.js 20+ and npm.
-
-```bash
-npm install
-npm run dev      # http://localhost:3000
-npm run build
-npm run start
-```
+Static files only: `index.html`, `styles.css`, `main.js`, and `images/`. Open `index.html`, or serve the folder with any static file server. No install step.
